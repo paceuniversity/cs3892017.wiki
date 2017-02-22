@@ -36,6 +36,7 @@
 * Slack
 * Android 
 * iOS
+* Camstudio
 
 ## Templates
 
