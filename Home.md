@@ -50,6 +50,7 @@
 
 * [Idea proposal ](http://csis.pace.edu/~scharff/gsd2016/ideaproposal2016.doc)
 * [Wiki content](http://csis.pace.edu/~scharff/gsd2016/WikiTemplate2016.docx)
+* [Wiki skeleton](https://github.com/paceuniversity/cs3892017/wiki/Team-Wiki-Skeleton)
 * [Backlog template/sample](https://docs.google.com/spreadsheets/d/1MyKivK6PZ1WnFGbhxCuuVY6fNfTHdzvYbMDZMuMH5GY/edit?usp=sharing)
 * [Sprint planning](http://csis.pace.edu/~scharff/gsd2016/SprintPlanning2016.docx)
 * [Scrum template](http://csis.pace.edu/~scharff/gsd2016/ScrumTemplate2016.docx)
