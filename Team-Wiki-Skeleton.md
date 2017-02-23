@@ -1,4 +1,4 @@
-App name
+**App name**
 
 **Team** 
 
