@@ -10,7 +10,7 @@
 
 * [Confucius Institute at Pace University](http://www.pace.edu/dyson/centers/confucius-institute)
 
-* Lecture series of the Confucius Institute
+* [Lecture series of the Confucius Institute](https://github.com/paceuniversity/cs3892017/wiki/Confucius-Institute-Lecture-Series/)
 
 ## The Chinese mobile market
 
