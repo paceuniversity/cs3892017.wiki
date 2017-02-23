@@ -1,1 +1,1 @@
-http:://csis.pace.edu/~scharff/public_html/cs3892017/cilectureseries.jpg
+![lectureseries at CI](http://csis.pace.edu/~scharff/cs3892017/cilectureseries.jpg)
