@@ -1,1 +1,1 @@
-![](sftp://csis.pace.edu/home/scharff/public_html/cs3892017/cilectureseries.jpg)
+![](http:://csis.pace.edu/home/scharff/public_html/cs3892017/cilectureseries.jpg)
