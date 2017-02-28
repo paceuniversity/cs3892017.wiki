@@ -1,6 +1,6 @@
 ## **Wiki of the project for CS 389 Spring 2017**
 
-![logo](http://scharff@csis.pace.edu/~scharff/cs3892017/chinalogo.png)
+![logo](http://csis.pace.edu/~scharff/cs3892017/chinalogo.png)
 
 ## Topic
 
