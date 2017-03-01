@@ -31,7 +31,7 @@
 
 [Team 3 - ](https://github.com/paceuniversity/CS3892017team3/wiki)
 
-[Team 4 - ](https://github.com/paceuniversity/CS3892017team4/wiki)
+[Team 4 - ](https://github.com/paceuniversity/CS3892017teamZACS/wiki)
 
 [Team 5 - ](https://github.com/paceuniversity/CS3892017team5/wiki)
 
