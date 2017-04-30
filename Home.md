@@ -58,8 +58,8 @@
 * [Scrum template](http://csis.pace.edu/~scharff/gsd2016/ScrumTemplate2016.docx)
 * [Demo & retrospective template](http://csis.pace.edu/~scharff/gsd2016/Demo%20and%20Retrospective%20Template2016.docx)
 * [GitHub organization](http://csis.pace.edu/~scharff/gsd2016/GitHubOrganization2016.docx)
-* [Presentation outline and Poster](http://csis.pace.edu/~scharff/gsd2016/presentationoutline2106.docx)
-* [Reflection on the software process] (http://csis.pace.edu/~scharff/gsd2016/SoftwareProcessReflection2016.docx)
+* [Presentation outline and Poster](http://csis.pace.edu/~scharff/cs3892017/presentationoutline2107.docx)
+* [Reflection on the software process](http://csis.pace.edu/~scharff/cs3892017/softwarereflection2017.docx)
 
 ## Projects of previous years
 
