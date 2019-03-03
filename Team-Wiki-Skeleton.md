@@ -20,6 +20,10 @@
 
 **Sprint 3** 
 
+**Final presentation**
+
+** Poster**
+
 **Process description**
 
 **Communications**
