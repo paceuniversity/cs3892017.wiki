@@ -2,7 +2,7 @@
 
 **Team** 
 
-**Description**
+**App description**
 
 **Idea Proposal**
 
